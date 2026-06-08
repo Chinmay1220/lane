@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* light — warm paper */
+  --bg: 247 246 243;
+  --surface: 255 255 255;
+  --elevated: 255 255 255;
+  --border: 229 226 220;
+  --fg: 28 27 24;
+  --muted: 120 116 108;
+  --subtle: 165 161 152;
+  --accent: 234 88 58; /* coral */
+  --accent-fg: 255 255 255;
+
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial,
+    sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", "Cascadia Code", Menlo, Consolas, monospace;
+}
+
+.dark {
+  /* dark — deep charcoal */
+  --bg: 15 16 19;
+  --surface: 23 24 28;
+  --elevated: 30 32 37;
+  --border: 41 43 49;
+  --fg: 237 236 233;
+  --muted: 148 146 140;
+  --subtle: 99 98 94;
+  --accent: 245 110 80;
+  --accent-fg: 23 24 28;
+}
+
+* {
+  border-color: rgb(var(--border));
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: rgb(var(--bg));
+  color: rgb(var(--fg));
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* keycap styling for shortcut hints */
+kbd {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  line-height: 1;
+  padding: 0.2rem 0.4rem;
+  border-radius: 0.35rem;
+  border: 1px solid rgb(var(--border));
+  background: rgb(var(--surface));
+  color: rgb(var(--muted));
+  box-shadow: 0 1px 0 rgb(var(--border));
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgb(var(--border));
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--subtle));
+  background-clip: padding-box;
+}
+
+/* hide scrollbar utility for horizontal board */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
