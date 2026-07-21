@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { Background } from "@/components/Background";
 import { Board } from "@/components/Board";
 import { CardModal } from "@/components/CardModal";
 import { CommandPalette } from "@/components/CommandPalette";
@@ -36,7 +37,8 @@ export default function Page() {
   }, []);
 
   return (
-    <div className="flex h-screen flex-col">
+    <div className="grain flex h-screen flex-col">
+      <Background />
       <Toolbar ref={searchRef} onOpenPalette={() => setPaletteOpen(true)} />
 
       <main className="min-h-0 flex-1">
