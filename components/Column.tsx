@@ -77,8 +77,10 @@ export function Column({
       <div
         ref={setNodeRef}
         className={cn(
-          "flex min-h-0 flex-1 flex-col gap-2 overflow-y-auto rounded-xl p-1.5 transition-colors no-scrollbar",
-          isOver ? "bg-accent/5 ring-1 ring-inset ring-accent/30" : "bg-transparent",
+          "glass flex min-h-0 flex-1 flex-col gap-2 overflow-y-auto rounded-2xl border border-border/60 p-2 transition-all no-scrollbar",
+          isOver
+            ? "border-accent/50 ring-2 ring-inset ring-accent/40 shadow-glow-sm"
+            : "shadow-card",
         )}
       >
         <SortableContext items={visibleIds} strategy={verticalListSortingStrategy}>

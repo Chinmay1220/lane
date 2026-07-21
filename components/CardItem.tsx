@@ -54,12 +54,16 @@ export function CardItem({
         }
       }}
       className={cn(
-        "group cursor-grab touch-none select-none rounded-xl border border-border bg-surface p-3 text-left shadow-card",
-        "transition-shadow hover:shadow-lift focus:outline-none focus-visible:ring-2 focus-visible:ring-accent",
+        "group relative cursor-grab touch-none select-none overflow-hidden rounded-xl border border-border/70 bg-surface/80 p-3 pl-3.5 text-left backdrop-blur-sm shadow-card",
+        "transition-all duration-150 hover:-translate-y-0.5 hover:border-accent/40 hover:shadow-lift",
+        "focus:outline-none focus-visible:ring-2 focus-visible:ring-accent",
         isDragging && !overlay && "opacity-40",
-        overlay && "rotate-2 cursor-grabbing shadow-lift",
+        overlay && "rotate-3 scale-[1.03] cursor-grabbing border-accent/50 shadow-glow",
       )}
     >
+      {/* priority accent bar */}
+      <span className={cn("absolute inset-y-0 left-0 w-1", meta.dot)} aria-hidden />
+
       <div className="flex items-start gap-2">
         <span className={cn("mt-1.5 h-2 w-2 shrink-0 rounded-full", meta.dot)} title={meta.label} />
         <p className="flex-1 text-sm font-medium leading-snug text-fg">{card.title}</p>

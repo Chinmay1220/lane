@@ -17,12 +17,14 @@ export const Toolbar = forwardRef<HTMLInputElement, { onOpenPalette: () => void 
     const { theme, toggle } = useTheme();
 
     return (
-      <header className="flex flex-wrap items-center gap-3 border-b border-border px-4 py-3 md:px-6">
-        <div className="flex items-center gap-2">
-          <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-accent text-accent-fg">
+      <header className="glass sticky top-0 z-30 flex flex-wrap items-center gap-3 border-b border-border/60 px-4 py-3 md:px-6">
+        <div className="flex items-center gap-2.5">
+          <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-accent-gradient text-accent-fg shadow-glow-sm">
             <Layers className="h-4 w-4" />
           </div>
-          <span className="text-base font-semibold tracking-tight">Lane</span>
+          <span className="shimmer-text animate-shimmer text-lg font-extrabold tracking-tight">
+            Lane
+          </span>
         </div>
 
         <div className="relative ml-1 flex-1 sm:max-w-xs">

@@ -54,7 +54,7 @@ export function CardModal({ cardId, onClose }: { cardId: string | null; onClose:
             animate={{ x: 0, opacity: 1 }}
             exit={{ x: 40, opacity: 0 }}
             transition={{ type: "spring", stiffness: 380, damping: 34 }}
-            className="relative z-10 flex h-full w-full max-w-md flex-col border-l border-border bg-elevated shadow-lift"
+            className="glass-strong relative z-10 flex h-full w-full max-w-md flex-col border-l border-border/60 shadow-lift"
           >
             <header className="flex items-center justify-between border-b border-border px-5 py-3">
               <span className="text-xs font-semibold uppercase tracking-wider text-muted">

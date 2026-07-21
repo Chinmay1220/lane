@@ -153,7 +153,7 @@ export function CommandPalette({
             animate={{ y: 0, opacity: 1, scale: 1 }}
             exit={{ y: -8, opacity: 0, scale: 0.98 }}
             transition={{ duration: 0.14 }}
-            className="relative z-10 w-full max-w-lg overflow-hidden rounded-2xl border border-border bg-elevated shadow-lift"
+            className="glass-strong relative z-10 w-full max-w-lg overflow-hidden rounded-2xl border border-border/60 shadow-lift"
           >
             <div className="flex items-center gap-2 border-b border-border px-4">
               <Search className="h-4 w-4 text-muted" />
